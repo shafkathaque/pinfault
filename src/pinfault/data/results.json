@@ -1,0 +1,832 @@
+{
+ "cover": [
+  3,
+  5,
+  9,
+  12,
+  15,
+  17,
+  20,
+  23,
+  26,
+  29,
+  34,
+  37,
+  40,
+  45,
+  49,
+  53,
+  56,
+  62,
+  64,
+  68,
+  71,
+  75,
+  77,
+  80,
+  85,
+  86,
+  90,
+  94,
+  101,
+  105,
+  110,
+  115
+ ],
+ "ties": [
+  [
+   9,
+   10
+  ],
+  [
+   12,
+   117
+  ],
+  [
+   68,
+   116
+  ],
+  [
+   71,
+   73
+  ],
+  [
+   86,
+   87
+  ],
+  [
+   110,
+   111,
+   112
+  ]
+ ],
+ "compare": [
+  {
+   "unreported_outage": false,
+   "pmus": 32,
+   "zf": 0.0,
+   "sigma": 0.005,
+   "l1": 94.1,
+   "one_bus": 91.5,
+   "resistive": 100.0,
+   "checked": 100.0
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 32,
+   "zf": 0.0,
+   "sigma": 0.01,
+   "l1": 92.4,
+   "one_bus": 89.8,
+   "resistive": 100.0,
+   "checked": 100.0
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 32,
+   "zf": 0.0,
+   "sigma": 0.02,
+   "l1": 90.7,
+   "one_bus": 91.5,
+   "resistive": 98.3,
+   "checked": 98.3
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 32,
+   "zf": 0.05,
+   "sigma": 0.005,
+   "l1": 94.1,
+   "one_bus": 95.8,
+   "resistive": 99.2,
+   "checked": 99.2
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 32,
+   "zf": 0.05,
+   "sigma": 0.01,
+   "l1": 91.5,
+   "one_bus": 93.2,
+   "resistive": 100.0,
+   "checked": 100.0
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 32,
+   "zf": 0.05,
+   "sigma": 0.02,
+   "l1": 83.9,
+   "one_bus": 86.4,
+   "resistive": 99.2,
+   "checked": 99.2
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 32,
+   "zf": 0.2,
+   "sigma": 0.005,
+   "l1": 89.8,
+   "one_bus": 89.8,
+   "resistive": 95.8,
+   "checked": 95.8
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 32,
+   "zf": 0.2,
+   "sigma": 0.01,
+   "l1": 74.6,
+   "one_bus": 77.1,
+   "resistive": 88.1,
+   "checked": 88.1
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 32,
+   "zf": 0.2,
+   "sigma": 0.02,
+   "l1": 65.3,
+   "one_bus": 68.6,
+   "resistive": 76.3,
+   "checked": 76.3
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 20,
+   "zf": 0.0,
+   "sigma": 0.005,
+   "l1": 91.5,
+   "one_bus": 91.5,
+   "resistive": 100.0,
+   "checked": 99.2
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 20,
+   "zf": 0.0,
+   "sigma": 0.01,
+   "l1": 86.4,
+   "one_bus": 91.5,
+   "resistive": 100.0,
+   "checked": 100.0
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 20,
+   "zf": 0.0,
+   "sigma": 0.02,
+   "l1": 76.3,
+   "one_bus": 76.3,
+   "resistive": 99.2,
+   "checked": 98.3
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 20,
+   "zf": 0.05,
+   "sigma": 0.005,
+   "l1": 86.4,
+   "one_bus": 89.8,
+   "resistive": 99.2,
+   "checked": 99.2
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 20,
+   "zf": 0.05,
+   "sigma": 0.01,
+   "l1": 74.6,
+   "one_bus": 80.5,
+   "resistive": 99.2,
+   "checked": 99.2
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 20,
+   "zf": 0.05,
+   "sigma": 0.02,
+   "l1": 66.1,
+   "one_bus": 68.6,
+   "resistive": 86.4,
+   "checked": 86.4
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 20,
+   "zf": 0.2,
+   "sigma": 0.005,
+   "l1": 73.7,
+   "one_bus": 76.3,
+   "resistive": 93.2,
+   "checked": 93.2
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 20,
+   "zf": 0.2,
+   "sigma": 0.01,
+   "l1": 63.6,
+   "one_bus": 64.4,
+   "resistive": 77.1,
+   "checked": 77.1
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 20,
+   "zf": 0.2,
+   "sigma": 0.02,
+   "l1": 34.7,
+   "one_bus": 39.0,
+   "resistive": 49.2,
+   "checked": 49.2
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 12,
+   "zf": 0.0,
+   "sigma": 0.005,
+   "l1": 83.1,
+   "one_bus": 86.4,
+   "resistive": 99.2,
+   "checked": 99.2
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 12,
+   "zf": 0.0,
+   "sigma": 0.01,
+   "l1": 72.9,
+   "one_bus": 78.0,
+   "resistive": 98.3,
+   "checked": 98.3
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 12,
+   "zf": 0.0,
+   "sigma": 0.02,
+   "l1": 64.4,
+   "one_bus": 65.3,
+   "resistive": 91.5,
+   "checked": 91.5
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 12,
+   "zf": 0.05,
+   "sigma": 0.005,
+   "l1": 81.4,
+   "one_bus": 81.4,
+   "resistive": 94.9,
+   "checked": 94.9
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 12,
+   "zf": 0.05,
+   "sigma": 0.01,
+   "l1": 62.7,
+   "one_bus": 64.4,
+   "resistive": 89.8,
+   "checked": 89.8
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 12,
+   "zf": 0.05,
+   "sigma": 0.02,
+   "l1": 47.5,
+   "one_bus": 52.5,
+   "resistive": 83.1,
+   "checked": 83.1
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 12,
+   "zf": 0.2,
+   "sigma": 0.005,
+   "l1": 58.5,
+   "one_bus": 62.7,
+   "resistive": 79.7,
+   "checked": 79.7
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 12,
+   "zf": 0.2,
+   "sigma": 0.01,
+   "l1": 39.0,
+   "one_bus": 43.2,
+   "resistive": 57.6,
+   "checked": 57.6
+  },
+  {
+   "unreported_outage": false,
+   "pmus": 12,
+   "zf": 0.2,
+   "sigma": 0.02,
+   "l1": 22.9,
+   "one_bus": 27.1,
+   "resistive": 33.9,
+   "checked": 33.9
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 32,
+   "zf": 0.0,
+   "sigma": 0.005,
+   "l1": 92.4,
+   "one_bus": 92.4,
+   "resistive": 99.2,
+   "checked": 98.3
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 32,
+   "zf": 0.0,
+   "sigma": 0.01,
+   "l1": 91.5,
+   "one_bus": 94.1,
+   "resistive": 99.2,
+   "checked": 98.3
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 32,
+   "zf": 0.0,
+   "sigma": 0.02,
+   "l1": 85.6,
+   "one_bus": 89.8,
+   "resistive": 97.5,
+   "checked": 97.5
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 32,
+   "zf": 0.05,
+   "sigma": 0.005,
+   "l1": 90.7,
+   "one_bus": 94.1,
+   "resistive": 98.3,
+   "checked": 98.3
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 32,
+   "zf": 0.05,
+   "sigma": 0.01,
+   "l1": 89.8,
+   "one_bus": 87.3,
+   "resistive": 99.2,
+   "checked": 99.2
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 32,
+   "zf": 0.05,
+   "sigma": 0.02,
+   "l1": 84.7,
+   "one_bus": 85.6,
+   "resistive": 98.3,
+   "checked": 97.5
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 32,
+   "zf": 0.2,
+   "sigma": 0.005,
+   "l1": 89.0,
+   "one_bus": 93.2,
+   "resistive": 97.5,
+   "checked": 97.5
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 32,
+   "zf": 0.2,
+   "sigma": 0.01,
+   "l1": 83.1,
+   "one_bus": 82.2,
+   "resistive": 89.8,
+   "checked": 89.0
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 32,
+   "zf": 0.2,
+   "sigma": 0.02,
+   "l1": 69.5,
+   "one_bus": 63.6,
+   "resistive": 71.2,
+   "checked": 71.2
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 20,
+   "zf": 0.0,
+   "sigma": 0.005,
+   "l1": 85.6,
+   "one_bus": 89.8,
+   "resistive": 98.3,
+   "checked": 97.5
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 20,
+   "zf": 0.0,
+   "sigma": 0.01,
+   "l1": 81.4,
+   "one_bus": 88.1,
+   "resistive": 98.3,
+   "checked": 98.3
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 20,
+   "zf": 0.0,
+   "sigma": 0.02,
+   "l1": 79.7,
+   "one_bus": 80.5,
+   "resistive": 96.6,
+   "checked": 96.6
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 20,
+   "zf": 0.05,
+   "sigma": 0.005,
+   "l1": 87.3,
+   "one_bus": 85.6,
+   "resistive": 95.8,
+   "checked": 95.8
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 20,
+   "zf": 0.05,
+   "sigma": 0.01,
+   "l1": 78.0,
+   "one_bus": 80.5,
+   "resistive": 94.9,
+   "checked": 95.8
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 20,
+   "zf": 0.05,
+   "sigma": 0.02,
+   "l1": 68.6,
+   "one_bus": 72.0,
+   "resistive": 89.8,
+   "checked": 89.8
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 20,
+   "zf": 0.2,
+   "sigma": 0.005,
+   "l1": 72.0,
+   "one_bus": 77.1,
+   "resistive": 83.9,
+   "checked": 83.9
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 20,
+   "zf": 0.2,
+   "sigma": 0.01,
+   "l1": 61.0,
+   "one_bus": 62.7,
+   "resistive": 74.6,
+   "checked": 74.6
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 20,
+   "zf": 0.2,
+   "sigma": 0.02,
+   "l1": 36.4,
+   "one_bus": 41.5,
+   "resistive": 50.8,
+   "checked": 50.8
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 12,
+   "zf": 0.0,
+   "sigma": 0.005,
+   "l1": 81.4,
+   "one_bus": 86.4,
+   "resistive": 96.6,
+   "checked": 94.9
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 12,
+   "zf": 0.0,
+   "sigma": 0.01,
+   "l1": 66.9,
+   "one_bus": 72.9,
+   "resistive": 94.9,
+   "checked": 90.7
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 12,
+   "zf": 0.0,
+   "sigma": 0.02,
+   "l1": 64.4,
+   "one_bus": 72.0,
+   "resistive": 93.2,
+   "checked": 93.2
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 12,
+   "zf": 0.05,
+   "sigma": 0.005,
+   "l1": 76.3,
+   "one_bus": 79.7,
+   "resistive": 96.6,
+   "checked": 95.8
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 12,
+   "zf": 0.05,
+   "sigma": 0.01,
+   "l1": 61.0,
+   "one_bus": 68.6,
+   "resistive": 92.4,
+   "checked": 92.4
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 12,
+   "zf": 0.05,
+   "sigma": 0.02,
+   "l1": 54.2,
+   "one_bus": 54.2,
+   "resistive": 72.0,
+   "checked": 72.0
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 12,
+   "zf": 0.2,
+   "sigma": 0.005,
+   "l1": 58.5,
+   "one_bus": 61.0,
+   "resistive": 78.0,
+   "checked": 78.0
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 12,
+   "zf": 0.2,
+   "sigma": 0.01,
+   "l1": 44.1,
+   "one_bus": 45.8,
+   "resistive": 59.3,
+   "checked": 59.3
+  },
+  {
+   "unreported_outage": true,
+   "pmus": 12,
+   "zf": 0.2,
+   "sigma": 0.02,
+   "l1": 22.9,
+   "one_bus": 25.4,
+   "resistive": 33.9,
+   "checked": 33.9
+  }
+ ],
+ "every_outage": {
+  "outages": 177,
+  "mean": {
+   "one_bus": 92.5,
+   "resistive": 99.2,
+   "checked": 98.1
+  },
+  "worst": {
+   "one_bus": 83.9,
+   "resistive": 94.1,
+   "checked": 91.5
+  },
+  "worst_branch": "68-69"
+ },
+ "reactive": [
+  {
+   "reactance": 0.0,
+   "one_bus": 93.8,
+   "resistive": 100.0,
+   "checked": 99.9
+  },
+  {
+   "reactance": 0.002,
+   "one_bus": 93.8,
+   "resistive": 98.3,
+   "checked": 95.8
+  },
+  {
+   "reactance": 0.005,
+   "one_bus": 94.3,
+   "resistive": 90.7,
+   "checked": 94.8
+  },
+  {
+   "reactance": 0.01,
+   "one_bus": 93.6,
+   "resistive": 75.0,
+   "checked": 93.9
+  },
+  {
+   "reactance": 0.02,
+   "one_bus": 93.8,
+   "resistive": 38.0,
+   "checked": 93.8
+  },
+  {
+   "reactance": 0.05,
+   "one_bus": 92.9,
+   "resistive": 16.7,
+   "checked": 92.9
+  },
+  {
+   "reactance": 0.1,
+   "one_bus": 91.4,
+   "resistive": 9.7,
+   "checked": 91.4
+  }
+ ],
+ "wrong_impedances": [
+  {
+   "branch": 0.1,
+   "machine": 0,
+   "one_bus": 94.0,
+   "resistive": 99.5,
+   "checked": 97.7
+  },
+  {
+   "branch": 0.2,
+   "machine": 0,
+   "one_bus": 92.5,
+   "resistive": 99.0,
+   "checked": 94.9
+  },
+  {
+   "branch": 0,
+   "machine": 0.3,
+   "one_bus": 92.5,
+   "resistive": 99.8,
+   "checked": 98.2
+  },
+  {
+   "branch": 0,
+   "machine": 0.5,
+   "one_bus": 90.0,
+   "resistive": 99.1,
+   "checked": 94.2
+  }
+ ],
+ "placement": {
+  "order": [
+   95,
+   51,
+   16,
+   21,
+   106,
+   45,
+   83,
+   72,
+   33,
+   63,
+   112,
+   9,
+   114,
+   90,
+   75,
+   1,
+   36,
+   55,
+   31,
+   60,
+   41,
+   87,
+   10,
+   6,
+   79,
+   116,
+   76,
+   13,
+   74,
+   77,
+   8,
+   101
+  ],
+  "rows": [
+   {
+    "pmus": 4,
+    "planned": 52.5,
+    "coverage": 39.8,
+    "low": 27.3,
+    "high": 46.6
+   },
+   {
+    "pmus": 8,
+    "planned": 76.2,
+    "coverage": 64.3,
+    "low": 54.9,
+    "high": 72.3
+   },
+   {
+    "pmus": 12,
+    "planned": 86.2,
+    "coverage": 76.9,
+    "low": 70.2,
+    "high": 82.2
+   },
+   {
+    "pmus": 16,
+    "planned": 91.3,
+    "coverage": 84.5,
+    "low": 77.9,
+    "high": 88.3
+   },
+   {
+    "pmus": 20,
+    "planned": 92.7,
+    "coverage": 89.7,
+    "low": 86.4,
+    "high": 93.3
+   },
+   {
+    "pmus": 24,
+    "planned": 95.2,
+    "coverage": 92.4,
+    "low": 90.7,
+    "high": 93.2
+   },
+   {
+    "pmus": 28,
+    "planned": 96.9,
+    "coverage": 94.7,
+    "low": 93.4,
+    "high": 95.6
+   },
+   {
+    "pmus": 32,
+    "planned": 97.6,
+    "coverage": 96.0,
+    "low": 96.0,
+    "high": 96.0
+   }
+  ]
+ },
+ "lists": {
+  "target": 0.95,
+  "outages": [
+   89,
+   88
+  ],
+  "rows": [
+   {
+    "pmus": 32,
+    "limit": 1.06,
+    "coverage": 94.9,
+    "coverage_near_outage": 79.3,
+    "median_size": 1.0,
+    "mean_size": 1.1,
+    "single": 88.7,
+    "single_right": 95.0,
+    "all_right": 90.2,
+    "worst_outage": 89.0
+   },
+   {
+    "pmus": 20,
+    "limit": 1.95,
+    "coverage": 95.0,
+    "coverage_near_outage": 79.8,
+    "median_size": 1.0,
+    "mean_size": 1.7,
+    "single": 69.1,
+    "single_right": 95.4,
+    "all_right": 82.2,
+    "worst_outage": 89.5
+   },
+   {
+    "pmus": 12,
+    "limit": 2.28,
+    "coverage": 94.8,
+    "coverage_near_outage": 79.4,
+    "median_size": 1.0,
+    "mean_size": 3.4,
+    "single": 51.8,
+    "single_right": 95.1,
+    "all_right": 72.6,
+    "worst_outage": 85.6
+   }
+  ]
+ }
+}
